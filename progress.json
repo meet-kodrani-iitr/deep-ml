@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:22:01.578Z",
+  "generated_at": "2026-12-29T06:24:46.060Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -142,6 +142,19 @@
       "path": "intuition/as-the-crow-flies-as-the-crow-flies",
       "first_solved_at": "2026-12-29T06:22:00.896Z",
       "last_pushed_at": "2026-12-29T06:22:00.896Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-29T06:24:45.359Z",
+      "last_pushed_at": "2026-12-29T06:24:45.359Z",
       "language": "python",
       "lines": 10
     }
