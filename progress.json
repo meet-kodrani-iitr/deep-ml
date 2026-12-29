@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-28T12:20:24.296Z",
+  "generated_at": "2026-12-29T06:22:01.578Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -131,6 +131,19 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-10-28T12:20:23.666Z",
       "last_pushed_at": "2026-10-28T12:20:23.666Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-29T06:22:00.896Z",
+      "last_pushed_at": "2026-12-29T06:22:00.896Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
